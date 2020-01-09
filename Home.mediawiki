@@ -8,7 +8,7 @@ __TOC__
 * <U> My course repo</U>: [[link |https://github.com/bcb420-2020/student_apostonaut|]]
 
 == Journals ==
-
+* [[ Journal: Installing and getting started with Docker | https://github.com/bcb420-2020/student_apostonaut/wiki/Journal:-Installing-and-getting-started-with-Docker]] - Docker setup
 
 == insights! ==
 
