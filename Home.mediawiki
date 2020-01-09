@@ -10,3 +10,5 @@ __TOC__
 
 
 == insights! ==
+
+{{CC-BY}}
