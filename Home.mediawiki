@@ -5,6 +5,7 @@ __TOC__
 * <U> Github</U> : apostonaut
 * <U> Major</U> : Computer Science
 * <U> email</U> : michael.j.apostolides (at) gmail (dot) com
+* <U> My course repo</U>: [[link |https://github.com/bcb420-2020/student_apostonaut|]]
 
 == Journals ==
 
