@@ -10,3 +10,23 @@ This installed Docker Desktop on my local machine. However, I initially was unab
 
 The above code block was produced automatically by MediaWiki by putting 4 spaces in front of each line.
 
+
+
+__TOC__
+
+
+= Docker =
+
+: Time estimated: 1 hour
+: Time taken 
+: Date started: Jan 9 2020
+: Date completed: 
+
+
+== Objective ==
+
+
+== Progress ==
+
+== Conclusion and outlook==
+
