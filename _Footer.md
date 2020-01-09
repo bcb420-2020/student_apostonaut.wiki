@@ -1,1 +1,1 @@
-{{CC-BY}}
+![](http://steipe.biochemistry.utoronto.ca/abc/images/c/c3/CreativeCommonsBy.png) This copyrighted material is licensed under a [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/). Follow the link to learn more.
