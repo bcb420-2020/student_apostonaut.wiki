@@ -3,6 +3,8 @@ __TOC__
 == Personal information ==
 * <U> Name</U> : Michael Apostolides
 * <U> Github</U> : apostonaut
+* <U> Major</U> : Computer Science
+* <U> email</U> : michael.j.apostolides (at) gmail (dot) com
 
 == Journals ==
 
