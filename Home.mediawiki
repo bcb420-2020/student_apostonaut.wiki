@@ -1,3 +1,7 @@
 __TOC__
 
-== TEST ==
+== Personal information ==
+* <U> Name</U> : Michael Apostolides
+* <U> Github</U> : apostonaut
+
+== Journals ==
