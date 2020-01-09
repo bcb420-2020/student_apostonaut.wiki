@@ -1,16 +1,4 @@
 
-I installed docker from the following link: 
-https://docs.docker.com/docker-for-mac/install/
-
-This installed Docker Desktop on my local machine. However, I initially was unable to use docker on the command line. I discovered this was because the executable was located at <code>/usr/local/bin/docker</code>, and <code>/usr/local/bin</code> was not part of $PATH on my machine.  So, I added the following to my .bash_profile file:
-
-
-    PATH="/usr/local/bin:${PATH}" 
-    export PATH
-
-The above code block was produced automatically by MediaWiki by putting 4 spaces in front of each line.
-
-
 
 __TOC__
 
@@ -24,9 +12,22 @@ __TOC__
 
 
 == Objective ==
-
+Install Docker Desktop on my local machine, get the command line tool working, and create a new Docker image and container using the BCB420 docker file located at https://github.com/bcb420-2020/General_Course_Info/blob/master/Dockerfile
 
 == Progress ==
+
+I installed docker from the following link: 
+https://docs.docker.com/docker-for-mac/install/
+
+This installed Docker Desktop on my local machine. However, I initially was unable to use docker on the command line. I discovered this was because the executable was located at <code>/usr/local/bin/docker</code>, and <code>/usr/local/bin</code> was not part of $PATH on my machine.  So, I added the following to my .bash_profile file:
+
+
+    PATH="/usr/local/bin:${PATH}" 
+    export PATH
+
+The above code block was produced automatically by MediaWiki by putting 4 spaces in front of each line.
+
+
 
 == Conclusion and outlook==
 
