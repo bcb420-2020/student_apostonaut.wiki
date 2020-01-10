@@ -34,7 +34,11 @@ This built a pulled the Docker image <code> bioconductor/release_core2:R3.6.0_Bi
 
 == Conclusion and outlook==
 
-The two RUN statements took an extremely long time to download and compile, and they failed. There were so many error messages throughout the log, I could not list them all. One example of an error statement is as follows
+I managed to successfully pull the bioconductor docker image as follows:
+    REPOSITORY                   TAG                 IMAGE ID            CREATED             SIZE
+    bioconductor/release_core2   R3.6.0_Bioc3.9      e5eb471161f4        8 months ago        2.16GB
+
+However, the two RUN statements took an extremely long time to download and compile, and they failed. There were so many error messages throughout the log, I could not list them all. One example of an error statement is as follows
 
     ERROR: dependencies ‘DOSE’, ‘enrichplot’, ‘GO.db’, ‘GOSemSim’ are not available for package ‘clusterProfiler’
 
