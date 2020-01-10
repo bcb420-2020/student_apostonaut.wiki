@@ -34,25 +34,25 @@ This built a pulled the Docker image <code> bioconductor/release_core2:R3.6.0_Bi
 
 == Conclusion and outlook==
 
-The additional packages in the RUN statement failed in their install. I am unsure why. I received the following message at the end:
+The two RUN statements took an extremely long time to download and compile, and they failed. I am unsure how to proceed. I received the following message at the end:
 
-Error: installation of package ‘clusterProfiler’ had non-zero exit status
-In addition: Warning messages:
-1: In install.packages(pkgs, ...) :
+    Error: installation of package ‘clusterProfiler’ had non-zero exit status
+    In addition: Warning messages:
+    1: In install.packages(pkgs, ...) :
   installation of package ‘GOSemSim’ had non-zero exit status
-2: In install.packages(pkgs, ...) :
+    2: In install.packages(pkgs, ...) :
   installation of package ‘ConsensusClusterPlus’ had non-zero exit status
-3: In install.packages(pkgs, ...) :
+    3: In install.packages(pkgs, ...) :
   installation of package ‘jpeg’ had non-zero exit status
-4: In install.packages(pkgs, ...) :
+    4: In install.packages(pkgs, ...) :
   installation of package ‘DOSE’ had non-zero exit status
-5: In install.packages(pkgs, ...) :
+    5: In install.packages(pkgs, ...) :
   installation of package ‘sesame’ had non-zero exit status
-6: In install.packages(pkgs, ...) :
+    6: In install.packages(pkgs, ...) :
   installation of package ‘pathview’ had non-zero exit status
-7: In install.packages(pkgs, ...) :
+    7: In install.packages(pkgs, ...) :
   installation of package ‘enrichplot’ had non-zero exit status
-8: In install.packages(pkgs, ...) :
+    8: In install.packages(pkgs, ...) :
   installation of package ‘TCGAbiolinks’ had non-zero exit status
-9: In install.packages(pkgs, ...) :
+    9: In install.packages(pkgs, ...) :
   installation of package ‘clusterProfiler’ had non-zero exit status
