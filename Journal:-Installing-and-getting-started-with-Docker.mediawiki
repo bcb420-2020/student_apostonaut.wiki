@@ -28,7 +28,7 @@ This installed Docker Desktop on my local machine. However, I initially was unab
 The above code block was produced automatically by MediaWiki by putting 4 spaces in front of each line.
 
 <B>Generating Docker Image </B>
-Next, I cloned the repo https://github.com/bcb420-2020/General_Course_Info to my local machine, and used the following command within the cloned repo to build my docker image with the Dockerfile contained within:
+Next, I cloned the repo https://github.com/bcb420-2020/General_Course_Info to my local machine, and used the following command within the cloned repo to build my docker image with the Dockerfile (https://github.com/bcb420-2020/General_Course_Info/blob/master/Dockerfile) contained within:
     $ docker build ./
 This built a pulled the Docker image <code> bioconductor/release_core2:R3.6.0_Bioc3.9 </code> onto my local machine, and installed the additional packages specified in the RUN statements in the Dockerfile.
 
