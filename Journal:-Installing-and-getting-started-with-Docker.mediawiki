@@ -34,7 +34,11 @@ This built a pulled the Docker image <code> bioconductor/release_core2:R3.6.0_Bi
 
 == Conclusion and outlook==
 
-The two RUN statements took an extremely long time to download and compile, and they failed. I am unsure how to proceed. I received the following message at the end:
+The two RUN statements took an extremely long time to download and compile, and they failed. There were so many error messages throughout the log, I could not list them all. One example of an error statement is as follows
+
+    ERROR: dependencies ‘DOSE’, ‘enrichplot’, ‘GO.db’, ‘GOSemSim’ are not available for package ‘clusterProfiler’
+
+I am unsure how to proceed. I received the following message at the end, which seems to list all the packages which failed to install.:
 
     Error: installation of package ‘clusterProfiler’ had non-zero exit status
     In addition: Warning messages:
