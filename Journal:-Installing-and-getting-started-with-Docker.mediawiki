@@ -6,9 +6,9 @@ __TOC__
 = Docker =
 
 : Time estimated: 1 hour
-: Time taken 
+: Time taken : 3 hours
 : Date started: Jan 9 2020
-: Date completed: 
+: Date completed: Jan 9 2019
 
 
 == Objective ==
