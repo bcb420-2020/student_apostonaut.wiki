@@ -68,4 +68,6 @@ I am unsure how to proceed. I received the following message at the end, which s
 Instead, I decided to run the bioconductor image on its own as follows:
     $ docker run -e PASSWORD=password -p 8787:8787 bioconductor/release_core2:R3.6.0_Bioc3.9
 
+The PASSWORD variable seemed to be required.
+
 Then, I went to <code>http://localhost:8787/</code> in my browser, and logged into rstudio to view the interactive Rstudio application with bioconductor
