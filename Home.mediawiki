@@ -11,4 +11,4 @@ __TOC__
 * [[ Journal: Installing and getting started with Docker | https://github.com/bcb420-2020/student_apostonaut/wiki/Journal:-Installing-and-getting-started-with-Docker]] - Docker setup
 
 == insights! ==
-
+* [[ insights! wiki page | https://github.com/bcb420-2020/student_apostonaut/wiki/insights!]]
