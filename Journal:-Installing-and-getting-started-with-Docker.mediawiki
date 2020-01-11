@@ -26,6 +26,7 @@ This installed Docker Desktop on my local machine. However, I initially was unab
     export PATH
 
 The above code block was produced automatically by MediaWiki by putting 4 spaces in front of each line.
+EDIT: the "source" tag does this, without the need for the 4 spaces/tab!
 
 <B>Generating Docker Image </B>
 Next, I cloned the repo https://github.com/bcb420-2020/General_Course_Info to my local machine, and used the following command within the cloned repo to build my docker image with the Dockerfile (https://github.com/bcb420-2020/General_Course_Info/blob/master/Dockerfile) contained within:
