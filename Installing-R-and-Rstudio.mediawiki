@@ -1,0 +1,1 @@
+[[ Installing R and Rstudio| https://bcb420-2020.github.io/R_basics/r-install.html]]
