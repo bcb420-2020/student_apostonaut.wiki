@@ -1,4 +1,11 @@
 <!-- overflow:auto; to fix collapsed display, because the toggle link has float:right; -->
-<div class="toccolours mw-collapsible" style="width:400px; overflow:auto;">
+<div class="mw-collapsible" style="width:400px; overflow:auto;">
 This text is collapsible. {{Lorem}}
 </div>
+
+{| class="wikitable collapsible collapsed"
+|-
+! This is the header cell, which is always shown
+|-
+| This cell is not shown by default.
+|}
