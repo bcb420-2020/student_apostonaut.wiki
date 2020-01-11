@@ -1,0 +1,7 @@
+
+"source" tag allows for code blocks
+<source>
+for i in range(10):
+    print("hello")
+</source>
+
