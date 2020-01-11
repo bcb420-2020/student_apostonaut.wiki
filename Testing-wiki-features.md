@@ -9,3 +9,11 @@ This text is collapsible. {{Lorem}}
 |-
 | This cell is not shown by default.
 |}
+<syntaxhighlight>
+for i in range(10:
+    print("hello")
+</syntaxhighlight>
+
+<div class="time-estimate">
+Time estimated: XXX h; taken XXX h; date started: 2017-MM-DD; date completed: 2017-MM-DD
+</div>
