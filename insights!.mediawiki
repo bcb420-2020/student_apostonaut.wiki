@@ -3,3 +3,5 @@ Add a category tag [[Category:Insights!]] to the page.
 As with all course-material, add a {{CC-BY}} tag to the bottom of the page to include a Creative Commons license.
 Whenever you make an interesting observation about the course, the material, or something else that you find inspiring, add it to your page.
 You can write only your insight, but it may be more valuable to add a bit of context. You may certainly review and revise, strenghten or discard insights throughout the term. And you are encouraged to study others opinions. However: be mindful that your insights are your own, personal, unique reflections. I could imagine one or two such insights per week.
+
+
