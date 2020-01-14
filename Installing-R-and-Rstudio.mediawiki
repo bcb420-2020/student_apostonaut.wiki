@@ -67,9 +67,11 @@ Error in formatDL(nm, txt, indent = max(nchar(nm, "w")) + 3) :
 </source>
 
 The purpose of the following code:
+<source>
 if (! requireNamespace("seqinr", quietly=TRUE)) {
   install.packages("seqinr")
 }
+</source>
 ...is to download a package if it is required without producing an error. Avoids having to download the package each time the script is called in an environment where the package is not yet downloaded. Ensures the packages is downloaded before we try and use it
 
 === Conclusion and outlook===
