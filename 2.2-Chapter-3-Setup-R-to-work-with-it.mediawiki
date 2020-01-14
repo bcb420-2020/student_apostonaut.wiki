@@ -8,22 +8,34 @@ __TOC__
 
 {{Vspace}}
 
-== <my activity> ==
+== Chapter 3 Setup R to work with it ==
 
 ;Objective
 : text ...
 
 <div class="time-estimate">
-Time estimated: 1 h; taken XXX h; date started: 2017-01-14; date completed: 2017-MM-DD
+Time estimated: 1 h; taken 45 min ; date started: 2020-01-14; date completed: 2020-01-14
 </div>
 
 ===Progress===
 
-;Activity 1
-: Notes ...
+;Worked through the R_Exercise-BasicSetup.R script
+: Was not sure what was meant by the following:
+   - Typing a newline character automatically indents the following line.
+   - Typing a newline inside a comment automatically prefixes the line
+     with a comment character.
 
-;Activity 2
-: Notes ...
+;Working directory
+<source>
+> getwd()
+> setwd()
+</source>
+
+Set to home directory:
+<source>
+setwd("~") 
+</source>
+
 
 === Conclusion and outlook===
 
