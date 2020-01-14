@@ -36,9 +36,11 @@ Set to home directory:
 setwd("~") 
 </source>
 
+;The workspace
+DO NOT save the workspace. This can have unintended consequences, and can be hard to troubleshoot. Save everything in scripts
 
 === Conclusion and outlook===
 
-Describe ...
+I found the feature of Rstudio of highlighting text and surrounding with quotes, brackets, etc. to be very useful!
 
 {{Vspace}}
