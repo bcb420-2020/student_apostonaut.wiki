@@ -11,7 +11,7 @@ __TOC__
 == <my activity> ==
 
 ;Objective
-: text ...
+Read this section
 
 <div class="time-estimate">
 Time estimated: 1 h; taken 10 min; date started: 2020-01-14; date completed: 2020-MM-DD
