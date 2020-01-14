@@ -44,6 +44,7 @@ The downloaded source packages are in
 Plotted AA residue volume versus hydrophobicity
   
 Couldn't access the "swissprot" database:
+<source>
 > library(seqinr)
 > choosebank("swissprot")
 Error in socketConnection(host = host, port = port, server = server, blocking = blocking,  :
@@ -56,10 +57,14 @@ Error in choosebank("swissprot") :
    o Check that your are connected to the internet.
    o Check that port 5558 is not closed by a firewall.
    o Try to increase timeout value (current is 5 seconds).
+</source>
 
+Could not successfully use the help feature of the library() function
+<source>
 > library(help = seqinr)
 Error in formatDL(nm, txt, indent = max(nchar(nm, "w")) + 3) :
   incorrect values of 'indent' and 'width'
+</source>
 
 The purpose of the following code:
 if (! requireNamespace("seqinr", quietly=TRUE)) {
