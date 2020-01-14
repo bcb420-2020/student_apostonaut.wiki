@@ -11,8 +11,7 @@ __TOC__
 == Chapter 3 Setup R to work with it ==
 
 ;Objective
-: text ...
-
+: Learn basics of R, setting working directory, saving .Rdata objects
 <div class="time-estimate">
 Time estimated: 1 h; taken 45 min ; date started: 2020-01-14; date completed: 2020-01-14
 </div>
@@ -41,6 +40,7 @@ DO NOT save the workspace. This can have unintended consequences, and can be har
 
 === Conclusion and outlook===
 
-I found the feature of Rstudio of highlighting text and surrounding with quotes, brackets, etc. to be very useful!
+* I found the feature of Rstudio of highlighting text and surrounding with quotes, brackets, etc. to be very useful!
+* Explicit beats implicit! Always re-create intermediate variables in scripts. Can save in .Rdata objects if they are large variables and computationally intensive, which gives you much more control over what you are saving and loading.
 
 {{Vspace}}
