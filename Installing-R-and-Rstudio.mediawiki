@@ -1,0 +1,78 @@
+
+<div class="b1">
+
+</div>
+
+
+{{Vspace}}
+
+__TOC__
+
+{{Vspace}}
+
+
+== Installing R and Rstudio ==
+
+;Objective
+: Work through the "Installing R and Rstudio" section of the course prep
+
+<div class="time-estimate">
+Time estimated: 1 h; taken 1 h; date started: 2017-01-12; date completed: 2017-01-14
+</div>
+
+===Progress===
+
+;Install R and Rstudio
+: I already have them installed, but needed to update them to the latest version
+
+;Used Library and Search
+<source>
+> library()
+> search()
+</source>
+
+;Installed and explored package "seqinr"
+<source>
+install.packages("seqinr",repos="https://cran.rstudio.com/") 
+</source>
+Received the following message:
+<source>
+The downloaded source packages are in
+	‘/private/var/folders/08/vwz34zpx5tn4ym0z98p0yf2c0000gn/T/RtmplZQ0gi/downloaded_packages’
+</source>
+
+Plotted AA residue volume versus hydrophobicity
+  
+Couldn't access the "swissprot" database:
+> library(seqinr)
+> choosebank("swissprot")
+Error in socketConnection(host = host, port = port, server = server, blocking = blocking,  :
+  cannot open the connection
+In addition: Warning message:
+In socketConnection(host = host, port = port, server = server, blocking = blocking,  :
+  pbil.univ-lyon1.fr:5558 cannot be opened
+Error in choosebank("swissprot") :
+  I wasn't able to open the socket connection:
+   o Check that your are connected to the internet.
+   o Check that port 5558 is not closed by a firewall.
+   o Try to increase timeout value (current is 5 seconds).
+
+> library(help = seqinr)
+Error in formatDL(nm, txt, indent = max(nchar(nm, "w")) + 3) :
+  incorrect values of 'indent' and 'width'
+
+The purpose of the following code:
+if (! requireNamespace("seqinr", quietly=TRUE)) {
+  install.packages("seqinr")
+}
+...is to download a package if it is required without producing an error. Avoids having to download the package each time the script is called in an environment where the package is not yet downloaded. Ensures the packages is downloaded before we try and use it
+
+=== Conclusion and outlook===
+
+Successfully installed R and Rstudio, and explored aspects of seqinr
+
+{{Vspace}}
+
+
+
+[[ Installing R and Rstudio| https://bcb420-2020.github.io/R_basics/r-install.html]] - Assignment page
