@@ -16,8 +16,8 @@ It is released as an online database called MSigDB, with corresponding desktop s
 Given a list of input genes of our choice, we can see which "gene sets" on MSigDB best overlap with this input list. We will get a list of top "gene set" hits, as well as a "Gene/geneset overlap matrix", which shows us a clickable matrix of exactly which of our query genes are in which gene sets.  
 
 For example, try the following set: DARS DDX18 DDX47 DHX15 EED EIF3D ELAC2 EXOSC8 FBL HDAC1 HNRNPA3  
-Go to the following page and check all boxes under the "Compute Overlaps" section: https://www.gsea-msigdb.org/gsea/msigdb/annotate.jsp
-
+Go to the following page and check all boxes under the "Compute Overlaps" section: https://www.gsea-msigdb.org/gsea/msigdb/annotate.jsp  
+Now click the "compute overlaps" button at the bottom. Pretty cool!!
 
 
 For example 
