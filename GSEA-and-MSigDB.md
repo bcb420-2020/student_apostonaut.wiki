@@ -20,7 +20,6 @@ Go to the following page and check all boxes under the "Compute Overlaps" sectio
 Now click the "compute overlaps" button at the bottom. Pretty cool!!
 
 
-For example 
 **References**  
 [1] https://www.gsea-msigdb.org/gsea/index.jsp  
 [2] https://www.gsea-msigdb.org/gsea/msigdb  
