@@ -5,14 +5,16 @@ MSigDB is a sort of meta-database, since it includes gene sets from KEGG, GO, Re
 
 This database seems useful for when we have a set of genes we are working with, and want to see the (many) ways that this set are related to one another. 
 
-
 **When was it published? Was it published?**
-The following is the full citation for the paper:
-Aravind Subramanian, Pablo Tamayo, Vamsi K. Mootha, Sayan Mukherjee, Benjamin L. Ebert, Michael A. Gillette, Amanda Paulovich, Scott L. Pomeroy, Todd R. Golub, Eric S. Lander, Jill P. Mesirov. **Gene set enrichment analysis: A knowledge-based approach for interpreting genome-wide expression profiles**. Proceedings of the National Academy of Sciences Oct 2005, 102 (43) 15545-15550; DOI: 10.1073/pnas.0506580102
-**How is it released? What identifiers does it use?**
+The following is the full citation for the paper from the first release:  
+Aravind Subramanian, Pablo Tamayo, Vamsi K. Mootha, Sayan Mukherjee, Benjamin L. Ebert, Michael A. Gillette, Amanda Paulovich, Scott L. Pomeroy, Todd R. Golub, Eric S. Lander, Jill P. Mesirov. **Gene set enrichment analysis: A knowledge-based approach for interpreting genome-wide expression profiles**. Proceedings of the National Academy of Sciences Oct 2005, 102 (43) 15545-15550; DOI: 10.1073/pnas.0506580102  
 
-**What sort of information does it offer us?**
+**How is it released? What identifiers does it use?**  
+It is released as an online database called MSigDB, with corresponding desktop software GSEA. It uses two different identifiers: "standard" (e.g. GO_NOTCH_SIGNALING_PATHWAY), and "systematic" (e.g. M13643). It seems like the "standard name" could change, but the "systematic name" is a stable identifier that will never change. [3]
 
+**What sort of information does it offer us?**  
+It offers us a wealth of information. For a given 
 **References**
-[1] https://www.gsea-msigdb.org/gsea/index.jsp
-[2] https://www.gsea-msigdb.org/gsea/msigdb
+[1] https://www.gsea-msigdb.org/gsea/index.jsp  
+[2] https://www.gsea-msigdb.org/gsea/msigdb  
+[3]https://software.broadinstitute.org/cancer/software/gsea/wiki/index.php/Gene_Set_Pages  
