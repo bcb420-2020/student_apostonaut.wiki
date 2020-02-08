@@ -12,9 +12,11 @@ Aravind Subramanian, Pablo Tamayo, Vamsi K. Mootha, Sayan Mukherjee, Benjamin L.
 **How is it released? What identifiers does it use?**  
 It is released as an online database called MSigDB, with corresponding desktop software GSEA. It uses two different identifiers: "standard" (e.g. GO_NOTCH_SIGNALING_PATHWAY), and "systematic" (e.g. M13643). It seems like the "standard name" could change, but the "systematic name" is a stable identifier that will never change. [3]
 
-**What sort of information does it offer us?**  
-It offers us a wealth of information. For a given 
-**References**
+**What sort of information does it offer us?**    
+Given a list of input genes of our choice, we can see which "gene sets" on MSigDB best overlap with this input list. We will get a list of top "gene set" hits, as well as a "Gene/geneset overlap matrix", which shows us a visulaization of exactly which of our query genes are in which gene sets.
+
+For example 
+**References**  
 [1] https://www.gsea-msigdb.org/gsea/index.jsp  
 [2] https://www.gsea-msigdb.org/gsea/msigdb  
 [3]https://software.broadinstitute.org/cancer/software/gsea/wiki/index.php/Gene_Set_Pages  
