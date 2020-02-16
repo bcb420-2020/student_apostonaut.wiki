@@ -126,3 +126,39 @@ Evalue <- 0.90
 biCode(myDB$taxonomy$species) %in% biCode(MYSPE)
 myDB$protein$taxonomyID %in% myDB$taxonomy$ID[(myDB$taxonomy$species == MYSPE)]
 ```
+
+Chapter 5 The NCBI Database and Services  
+-----------------------
+
+searching "mbp1" on NCBI is not a good way to search, since mbp can stand for many things, so is non-specific  
+
+Wildcards : NC_0000*[Accession] AND Human[Organism]  
+
+Note down the RefSeq ID and the UniProt (SwissProt) ID of Mbp1 in your journal.  
+UNIPROT: P39678  
+ACCESSION   CAA98618  
+Under “Analyze this Sequence”: Identify Conserved Domains:  
+-shows a list of conserved domains in Mbp1 ( KilA-N, ANKYR,     SbcC super family)  
+Under “Protein 3D Structure”: See all 3 structures…  
+-shows 3 images:  
+i) Mbp1 From Saccharomyces Cerevisiae[Transcription Regulation]  
+ii)DNA-BINDING DOMAIN OF MBP1[CELL CYCLE]  
+iii)NMR Structure of the DNA-binding Domain of Cell Cycle Protein, Mbp1(2-124) from Saccharomyces cerevisiae[CELL CYCLE]  
+
+Under “Pathways for the MBP1 gene”: Cell cycle - yeast  
+-description of the yeast cell cycle, and a diagram of it  
+
+Under “Related information”: Homologs of the MBP1 gene:  
+-HomoloGene:34457. Gene conserved in Ascomycota  
+-info about homologs  
+
+
+Search field descriptions and tags in the PubMed help document, (in particular [DP], [AU], [TI], and [TA])  
+https://www.ncbi.nlm.nih.gov/books/NBK3827/  
+DP:Publication Date  
+AU: Author   
+TI: Title  
+TA: Journal  
+
+"Understand how you can restrict a search to reviews only, and what the link to Related citations… is useful for1."  
+-IT IS NOT CLEAR TO ME HOW TO DO THIS  
