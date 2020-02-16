@@ -11,7 +11,9 @@ __TOC__
 * [[Journal Entry Template | https://github.com/bcb420-2020/student_apostonaut/wiki/Journal-Entry-Template]]
 * [[ Journal: Installing and getting started with Docker | https://github.com/bcb420-2020/student_apostonaut/wiki/Journal:-Installing-and-getting-started-with-Docker]] - Docker setup
 * [[Plagiarism | https://github.com/bcb420-2020/student_apostonaut/wiki/Plagiarism]]
-* [[GSEA-and-MSigDB | https://github.com/bcb420-2020/student_apostonaut/wiki/GSEA-and-MSigDB]]
+* [[R basics journal entry (Ch 7 to 15) | https://github.com/bcb420-2020/student_apostonaut/wiki/R-basics-journal-entry-(Ch-7-to--15)]]
+* [[Assignment 1 notes | https://github.com/bcb420-2020/student_apostonaut/wiki/GSEA-and-MSigDB]]
+* [[GSEA-and-MSigDB | https://github.com/bcb420-2020/student_apostonaut/wiki/Assignment-1-notes]]
 
 
 == insights! ==
