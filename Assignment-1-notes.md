@@ -16,7 +16,7 @@ The above command is in the following format:
 `$ docker commit -m "message pertaining to packages installed" <CONTAINER ID> <NEW IMAGE NAME>`   
 
 To run the docker container(geometadb package installed), use the following command:  
-`$ docker run -v /Users/andreeduquette/BCB420/student_apostonaut/assignment1:/home/username -e USER=username -e PASSWORD=password -p 8787:8787 geometadb_edger:latest`  
+`$ docker run -v /Users/andreeduquette/BCB420/student_apostonaut/assignment1:/home/username -e USER=username -e PASSWORD=password -p 8787:8787 geometadb_edger_rnotebooks:latest`  
 
 I've installed edgeR so will create a new container image:  
 
