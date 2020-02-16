@@ -16,8 +16,8 @@ __TOC__
 * [[Plagiarism | https://github.com/bcb420-2020/student_apostonaut/wiki/Plagiarism]]
 * [[R basics journal entry (Ch 7 to 15) | https://github.com/bcb420-2020/student_apostonaut/wiki/R-basics-journal-entry-(Ch-7-to--15)]]
 * [[Bioinfo Basics (quiz preparation) | https://github.com/bcb420-2020/student_apostonaut/wiki/Bioinfo-Basics-(quiz-preparation)]]
-* [[Assignment 1 notes | https://github.com/bcb420-2020/student_apostonaut/wiki/GSEA-and-MSigDB]]
-* [[GSEA-and-MSigDB | https://github.com/bcb420-2020/student_apostonaut/wiki/Assignment-1-notes]]
+* [[GSEA-and-MSigDB | https://github.com/bcb420-2020/student_apostonaut/wiki/GSEA-and-MSigDB]]
+* [[Assignment 1 notes | https://github.com/bcb420-2020/student_apostonaut/wiki/Assignment-1-notes]]
 
 
 == insights! ==
