@@ -1,10 +1,20 @@
+Chapter 3 Storing Data
+----------------------
+JOURNAL ENTRY FOR CREDIT  
+
+-RefSeq or UniProt entry: protein identifiers  
+
+`philDB["person"]` vs `philDB[["person"]]`  
+- SINGLE brackets returns a LIST CONTAINING the object  
+- DOUBLE brackets returns the OBJECT (in this case, a data frame) (`philDB$person` does the same thing)  
+- both $ and `[[""]]` can be used to ACCESS and ASSIGN values to the list ( they are equivalent operators)  
 
 
 
--    Write and submit code that adds another philosopher to the datamodel:
+ Write and submit code that adds another philosopher to the datamodel:
        Immanuel Kant, (1724 - 1804), Enlightenment Philosophy.  
        Works: Critique of Pure Reason (1781), Critique of Judgement (1790)  
--    Write and submit code that lists the books in alphabetical order, followed by the author and the year of publishing. Format your output like:
+    Write and submit code that lists the books in alphabetical order, followed by the author and the year of publishing. Format your output like:
 -    "Analects" - Kongzi (220 BCE)
 -    Show the result.
 
@@ -57,6 +67,7 @@ for (idx in idxs){
 }
 ```
 
+# MYSPE Assignment (BIN-Storing_data.R)  
 
 MBP1_GIALA.json
 ---------------
@@ -89,6 +100,14 @@ MBP1_GIALA.json
      "1141 fsfsksmksp rsfskt"
        ]
   }
+]
+```
+GIALAtaxonomy.json
+-----------------
+```
+[
+  { "ID" : 5741,
+    "species" : "Giardia lamblia ATCC 50803"}
 ]
 ```
 
