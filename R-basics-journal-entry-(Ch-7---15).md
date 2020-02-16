@@ -91,4 +91,62 @@ e.g.
 `> any(x > 5)`  
 ... retunrs TRUE if any elements of vector x meet that condition   
 
+`>apply(dat[ , 5:7], 1, function(x){any(x >0.5)})`    
+... returns boolean vector of which rows (1) of dat[, 5:7] have any element which is greater than 0.5  
+`> dat[ ,apply(dat[ , 5:7], 1, function(x){any(x >0.5)}) ]`  
+... returns those rows for which the boolean vector is TRUE  
 
+string matching:  
+
+grep(), and the `%in%` operator  
+`> grep("r", dat[ ,3])`  
+-column 3 of dat is a list of strings. The above expression returns the row numbers of which strings contain "r"  
+`> dat[grep("r", dat[,3]),]`  
+-returns those rows which meet the above condition  
+`> grep("^c", dat[ ,3])`  
+-returns those row numbers which begin with c. the "^" indicates beginning of the line  
+
+%in%  
+`> dat[ , 3] %in% c("spider", "centipede")`  
+- returns boolean vector of rows which have their column 3 value present in the vector c("spider", "centipede")  
+`> which(dat[ , 3] %in% c("spider", "centipede"))`  
+- returns row numbers instead of a boolean value  
+-BOTH can be used to subset "dat"  
+- %in% operator requires TWO VECTORS  
+
+which, unique, duplicated  
+
+sample()  
+-takes a vector and randomizes it  
+
+nchar()  
+-returns the number of characters in a string  
+
+Chapter 11 Control structures of R  
+----------------------------------  
+
+Bottom line: always use || and && in control structures.  
+-use | and & for comparing vectors  
+
+-Pre-allocating variables and filling them after is more efficient than expanding them as they are filled, can make a huge  performance difference  
+-using vectorized operations is even better!  
+
+seq_along(v)  
+-builds a list of ascending indicies of "v" (i.e. if "v" has 5 elements, will return a vector "1 2 3 4 5"  
+
+A rocket ship has to sequence a countdown for the rocket to launch. You are starting the countdown from 3. You want to print the value of variable named txt that outputs:  
+
+`[1] “3” “2” “1” “0” “Lift Off!”` Using what you learned above, write a while loop that gives the output above.  
+
+```
+start <- 3
+current <- start
+txt <- as.character(current)
+while ( current > 0){
+    current <- current - 1
+    txt <- c(txt, as.character(current))
+
+}
+txt <- c(txt, "Lift Off!")
+print(txt)
+```
