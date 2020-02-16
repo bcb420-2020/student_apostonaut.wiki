@@ -10,6 +10,9 @@ __TOC__
 == Journals ==
 * [[Journal Entry Template | https://github.com/bcb420-2020/student_apostonaut/wiki/Journal-Entry-Template]]
 * [[ Journal: Installing and getting started with Docker | https://github.com/bcb420-2020/student_apostonaut/wiki/Journal:-Installing-and-getting-started-with-Docker]] - Docker setup
+* [[2.1 Installing R and Rstudio | https://github.com/bcb420-2020/student_apostonaut/wiki/2.1-Installing-R-and-Rstudio]]
+* [[2.2 Chapter 3 Setup R to work with it | https://github.com/bcb420-2020/student_apostonaut/wiki/2.2-Chapter-3-Setup-R-to-work-with-it]]
+* [[2.2 Chapter 3 Setup R to work with it | https://github.com/bcb420-2020/student_apostonaut/wiki/2.2-Chapter-3-Setup-R-to-work-with-it]]
 * [[Plagiarism | https://github.com/bcb420-2020/student_apostonaut/wiki/Plagiarism]]
 * [[R basics journal entry (Ch 7 to 15) | https://github.com/bcb420-2020/student_apostonaut/wiki/R-basics-journal-entry-(Ch-7-to--15)]]
 * [[Assignment 1 notes | https://github.com/bcb420-2020/student_apostonaut/wiki/GSEA-and-MSigDB]]
