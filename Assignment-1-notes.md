@@ -9,16 +9,16 @@ DOCKER
 
 For example, I've installed GEOmetadb, so I will use the following command to make a new image:  
 
-$ docker commit -m "GEOmetadb" 4a6a528b35da GEOmetadb 
+`$ docker commit -m "GEOmetadb" 4a6a528b35da GEOmetadb` 
 
 The above command is in the following format:  
 
-$ docker commit -m "message pertaining to packages installed" <CONTAINER ID> <NEW IMAGE NAME>   
+`$ docker commit -m "message pertaining to packages installed" <CONTAINER ID> <NEW IMAGE NAME>`   
 
 To run the docker container(geometadb package installed), use the following command:  
-docker run -v /Users/andreeduquette/BCB420/student_apostonaut/assignment1:/home/username -e USER=username -e PASSWORD=password -p 8787:8787 geometadb_edger:latest  
+`$ docker run -v /Users/andreeduquette/BCB420/student_apostonaut/assignment1:/home/username -e USER=username -e PASSWORD=password -p 8787:8787 geometadb_edger:latest`  
 
 I've installed edgeR so will create a new container image:  
 
-$ docker commit -m "geometadb_edger" 2ae7c66df985  geometadb_edger  
+`$ docker commit -m "geometadb_edger" 2ae7c66df985  geometadb_edger`  
 
