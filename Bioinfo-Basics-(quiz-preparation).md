@@ -1,5 +1,7 @@
 Chapter 3 Storing Data
 ----------------------
+JAN 20 2020
+
 JOURNAL ENTRY FOR CREDIT  
 
 -RefSeq or UniProt entry: protein identifiers  
