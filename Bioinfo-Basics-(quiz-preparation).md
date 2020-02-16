@@ -1,0 +1,109 @@
+
+
+
+-    Write and submit code that adds another philosopher to the datamodel:
+       Immanuel Kant, (1724 - 1804), Enlightenment Philosophy.  
+       Works: Critique of Pure Reason (1781), Critique of Judgement (1790)  
+-    Write and submit code that lists the books in alphabetical order, followed by the author and the year of publishing. Format your output like:
+-    "Analects" - Kongzi (220 BCE)
+-    Show the result.
+
+- MY CODE
+```
+kant <- data.frame(id=autoincrement(philDB$person),
+                   name="Immanuel Kant",
+                   born="1724",
+                   died="1804",
+                   school="Enlightenment Philosophy",
+                   stringsAsFactors = F)
+(philDB$person <- rbind(philDB$person, kant))
+
+reason <- data.frame(id=autoincrement(philDB$books),
+                     title="Critique of Pure Reason",
+                     published="1781",
+                     stringsAsFactors=F)
+philDB$books <- rbind(philDB$books, reason)
+judgement <- data.frame(id=autoincrement(philDB$books),
+                        title="Critique of Judgement",
+                        published="1790",
+                        stringsAsFactors=F)
+(philDB$books <- rbind(philDB$books, judgement))
+
+reason_work <- data.frame(id=autoincrement(philDB$works),
+                          personID=5,
+                          bookID=6,
+                          stringsAsFactors = F)
+(philDB$works <- rbind(philDB$works, reason_work))
+
+judgement_work <- data.frame(id=autoincrement(philDB$works),
+                          personID=5,
+                          bookID=7,
+                          stringsAsFactors = F)
+(philDB$works <- rbind(philDB$works, judgement_work))
+```
+
+Write and submit code that lists the books in alphabetical order, followed by the author and the year of publishing. Format your output like: "Analects" - Kongzi (220 BCE)  
+- MY CODE
+```
+idxs <- order(philDB$books$title)
+for (idx in idxs){
+  cat(sprintf("\"%s\" - ", philDB$books$title[idx]))
+  (authorID <- philDB$works[philDB$works$bookID == philDB$books$id[idx],]$personID)
+  (authorName <- philDB$person[philDB$person$id == authorID,]$name)
+  cat(sprintf("%s ", authorName))
+  pub <- philDB$books$published[idx]
+  cat(sprintf("(%s)", pub))
+  cat("\n")
+}
+```
+
+
+MBP1_GIALA.json
+---------------
+```
+[
+  { "name" : "MBP1_GIALA",
+    "RefSeqID" : "XM_001710216.1",
+    "UniProtID" : "A8B3N5",
+    "taxonomyID" : 5741,
+    "sequence" : [
+"1 mqtasdwfka ikdrshnavs knmktfqgtk naqgetalml avrsrdiqmv kllaplesgi",
+"       61 fnndgetalm iaskidfadg akhlhalegh lhnkdgqtal miaamndcss virrlmpetr",
+"      121 ydvdslgrta lalaaeanav eamralttht nmiydmdsqs aliyatirdn pealsylsef",
+"      181 ikesgeslrl sttkaptyss kipsavsqqg pqspgispdt lkqvldqeid nklailerri",
+"      241 meardcapgn iaqkkaledq idtlnndivl mnqhrdklea qmakgssanr rkssvsqmks",
+"      301 apqrsgstvs saragstkrp ptgfagheqe afsprgvgkg stsrsgrrqe epspwkplgg",
+"      361 rggktfdeia aetqkqhypt nngsnirypt pksgragsts gnalrssvsg atprmagtpg",
+"      421 anlrgsmmds qsglhrsrip qpdfsptggy kssnresdsg ahllmsastr sklaeiyqrk",
+"      481 ltdkiqaihq tlienrpgll rlnkktdnlv ramrelqtii nddeelrkln vnweraidar",
+"      541 ierltdelrv lsssttsvis qnsyfsevgd igqsveelie yisrtddgdd ghlidgedee",
+"      601 rfkrivstpv asshidrnvs pepspsimee ppysialqna maknkrlsma vqsnpslgrl",
+"      661 lsdnenllea llssdklfda lvgnpelvsa ltmnpellrk tclypdvvav lsqddsvlke",
+"      721 ivadpmlvdq vaadpsvvev ickdkktaek lmnalprlpt ateqevqdgt llyevivenl",
+"      781 npsapcsptl deelckaatr vqdsstceds tdstatslrs rysyangpff aegerikasg",
+"      841 gylhhvyvsk gdptiqgesm celaaqlidk adealetada vsmtmtplmk aaknndvklv",
+"      901 kdllkeyakq qtangdtalm yaarngnvki tkelllmenk mtmkngetal isavrygqgk",
+"      961 alklllphea kmqskdghta lmhavlnnrp alvkllakae caiqtpdtqa salmyaaesg",
+"     1021 qiplakplvk leaglknidn ktammmaaeq gnlplvkalm kveggmqdnd gytammyaam",
+"     1081 nghksicall nkiegnitdt ngrtaqdwas tagheecavt mtpkttysri nnnsksgtfs",
+     "1141 fsfsksmksp rsfskt"
+       ]
+  }
+]
+```
+
+```
+library(jsonlite)
+source("./scripts/ABC-createRefDB.R")
+myDB <- dbAddProtein(    myDB, fromJSON("data/MBP1_GIALA.json"))
+myDB <- dbAddTaxonomy(   myDB, fromJSON("data/GIALAtaxonomy.json"))
+
+MYSPE <- "Giardia lamblia ATCC 50803"
+sel <- myDB$taxonomy$species == MYSPE
+myDB$taxonomy[sel, ]
+sel <- myDB$protein$name == paste0("MBP1_", biCode(MYSPE))
+myDB$protein$RefSeqID[sel]
+Evalue <- 0.90
+biCode(myDB$taxonomy$species) %in% biCode(MYSPE)
+myDB$protein$taxonomyID %in% myDB$taxonomy$ID[(myDB$taxonomy$species == MYSPE)]
+```
