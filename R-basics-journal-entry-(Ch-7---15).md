@@ -1,5 +1,7 @@
 # Notes on the remainder of the R basics tutorial  
 
+NOTE: although I have submitted these notes on Feb 16 2020, these were made leading up to the test between Jan 16-20 2020 (It takes away from my flow to have to format the notes as I work through modules, so I decided to format and submit them afterwards).  
+
 JAN 16 2020  
 
 Chapter 7 R scalars and vectors  
@@ -150,3 +152,30 @@ while ( current > 0){
 txt <- c(txt, "Lift Off!")
 print(txt)
 ```
+
+Chapter 12 R Functions  
+----------------------  
+
+parameter names can be used to specify function arguments. If they are, order of specification does not matter:  
+`> complex(imaginary = pi, real = 0)`  
+The shortest string prefix possible can be used instead of writing out the whole parameter name, but DON"T DO THIS. It is poor practice and can cause problems if you make a mistake with the "shortest string", since if there are many parameters it might be difficult to deterine this  
+`> complex(r = 0, i = pi)`  
+
+missing(paramenter)  
+-can use this to catch a parameter that is missing in a function call. Can also specify a default value of parameters.  However, if we use the missing() function, we can then assign that parameter a value from inside the function, perhaps performing a complex computation based on other parameters to compute its value. This cannot be done if a default value is specified (since missing(parameter) will see that the parameter has been specified)  
+
+```
+countDown <- function(start){
+  current <- start
+  txt <- as.character(current)
+  while (current > 0 ){
+    current <- current - 1
+    txt <- c(txt, as.character(current))
+  }
+  txt <- c(txt, "Lift Off!")
+  print(txt)
+}
+
+countDown(5)
+```
+
