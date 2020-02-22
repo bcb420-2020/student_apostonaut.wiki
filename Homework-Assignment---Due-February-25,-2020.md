@@ -4,13 +4,24 @@ Multiple hypothesis testing - Benjamini hochberg
 Answer the questions below:  
 
 * What is the top term returned in each data source?  
-1) Go biologoical process: GO:0006955
-2) Reactome: REAC:R-HSA-168256
-3) Wiki pathways: WP:WP3945
+1) Go biologoical process: GO:0006955 (immune response)
+2) Reactome: REAC:R-HSA-168256 (Immune System)
+3) Wiki pathways: WP:WP3945 (TYROBP Causal Network)
 
-* How many genes are in each of the above genesets returned? (hint, in the Detailed results tab of g:profiler results if you click on the arrows next to the stats heading you will be able to see the number of genes in a term, number of genes in your query and number of genes in your query that are also in your term)  
+* How many genes are in each of the above genesets returned?  
+1) T = 2286
+2) T = 2146
+3) T = 61
 * How many genes from our query are found in the above genesets?  
+1) T∩Q = 280
+2) T∩Q = 217
+3) T∩Q = 27
+
 Change g:profiler settings so that you limit the size of the returned genesets. Make sure the returned genesets are between 5 and 200 genes in size. Did that change the results?  
+1) Go biologoical process: 
+2) Reactome: 
+3) Wiki pathways: 
+
 * Which of the 4 ovarian cancer expression subtypes do you think this list represents?  
 * Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with in g:profiler?  
 Don't forget to update your journal with your results.  
