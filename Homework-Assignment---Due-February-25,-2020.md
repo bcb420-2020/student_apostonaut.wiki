@@ -18,9 +18,17 @@ Answer the questions below:
 3) T∩Q = 27
 
 Change g:profiler settings so that you limit the size of the returned genesets. Make sure the returned genesets are between 5 and 200 genes in size. Did that change the results?  
-1) Go biologoical process: 
-2) Reactome: 
-3) Wiki pathways: 
+ANS: Yes it does:
+
+1) Go biologoical process: GO:0034341 (response to interferon-gamma)  
+T = 196  
+T∩Q = 48  
+2) Reactome: REAC:R-HSA-198933  (Immunoregulatory interactions between a Lymphoid and a non-Lymphoid cell)
+T = 181  
+T∩Q = 47  
+3) Wiki pathways: Wiki pathways: WP:WP3945 (TYROBP Causal Network)
+T = 61  
+T∩Q = 27  
 
 * Which of the 4 ovarian cancer expression subtypes do you think this list represents?  
 * Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with in g:profiler?  
