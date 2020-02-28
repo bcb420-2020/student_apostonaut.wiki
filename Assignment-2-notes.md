@@ -14,11 +14,22 @@ What I've done so far:\
 -I also modified my final.df from a1 to retain genes which did not have an hgnc_symbol\
 
 **Fitting**: using lmFit and eBayes from Limma package\
+-I previously tried Bonferronni correction correction, but this proved to be too stringent. As 1/4 genes `c("VCAN", "CD58", "CD200",  "SIGIRR")` investigated by paper had a large p-value (0.02), this removed this gene from analysis, and I wanted to show in MA plot the results of paper from which data was taken\ 
 
 **MA plot**: I did not use the plotMA function from limma for this. At Ruth's suggestion, I simply used the default plot() function, plotting AveExpr (average expression) versus logFC (log fold change) values from the limma fitting model.\
 -This proved to be needed, since the plotMA function was giving strange errors and I could not find an intuitive documentation/example for the exact objects/function parameters needed for this function (no similar MWE could be found online).\
 -I coloured the points based on my 0.05 p-value threshold, and included 4 genes which my paper looked at (they had roles in inflammation in diabetes, and were reported as having reduced expression in diabetic endothelial cells exposed to SAHA.\
 -I found the same reduced expression in my analysis, and labelled them as such in the MA plot.\
+
+**Heatmap**:\
+-DMSO and SAHA treatments cluster separately. There is very strong separation of these two conditions\
+
+
+**Pathway analysis**:\
+-used `gprofiler2` R package, which has the most up to date data which corresponds to the current web interface of the gprofiler website.\
+- I chose gprofiler since we gained familiarity with it in class, and also since it has an R interface which allows ease of integration into the R notebook. Using the web interface to explore the data proved tedious and time consuming, and was abandoned.\
+-
+-Wnt signalling pathway found to be a term 
 
 
 
