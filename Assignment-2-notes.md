@@ -31,12 +31,15 @@ What I've done so far:\
 -
 -Wnt signalling pathway found to be a term that comes up in the GO:BP (biological pathways) category from gprofiler. \
 - Found only in **upregulated** hits. Term "negative regulation of wnt signalling pathway" comes up twice, suggesting the hits for Wnt pathway-related genes that are being upregulated are actually inhibiting wnt pathway/function. SAHA is known to repress Wnt target genes in colorectal carcinoma cells (https://www.spandidos-publications.com/ijo/45/4/1715), so upregulation of genes which repress Wnt pathway makes sense.\
--in the above referenced paper, CCDN1, MYC, VEGF, MMP7, survivin and TCF7L2  genes are said to be downregulated in colorectal cancer cells when treated with SAHA. However, these genes do not seem to have substantial DE in the primary vascular endothelial cells treated with SAHA in the data's paper. It appears that other genes may be responsible for the Wnt pathway coming up in gprofiler upregulated hits. 
+-in the above referenced paper, CCDN1, MYC, VEGF, MMP7, survivin and TCF7L2  genes are said to be downregulated in colorectal cancer cells when treated with SAHA. However, these genes do not seem to have substantial DE in the primary vascular endothelial cells treated with SAHA in the data's paper. It appears that other genes may be responsible for the Wnt pathway coming up in gprofiler upregulated hits. \
 
 **TODO**:\
 -Need to investigate TF over-representation in significant hits. Is there a greater representation of TFs? This might fit in wit hthe story relating to wnt-pathway\
--Investigate which genes might be responsible for Wnt gprofiler hits. It is likely the genes are different from the genes shown to be downregulated in colorectal carcinoma cells
+-Investigate which genes might be responsible for Wnt gprofiler hits. It is likely the genes are different from the genes shown to be downregulated in colorectal carcinoma cells\
 
+FEB 29 2020
+-Added 2 genes to the "MA plot", which correspond to inflammatory genes overexpressed in dHAECs which are downregulated upon SAHA treatment\
+-completed a substantial portion of the interpretation section. Conclusively showed that I was able to replicate the results from the original paper. ALso showed literature support for top up and down-regulated genes
 
 
 
