@@ -1,0 +1,37 @@
+
+<div class="b1">
+Sample Journal
+</div>
+{{Vspace}}
+
+__TOC__
+
+{{Vspace}}
+
+== Homework assignment: Practice using GSEA ==
+
+;Objective
+Complete the homework assignment here : 
+https://github.com/bcb420-2020/Student_Wiki/wiki#Homework_assignment__Due_March_102020
+
+<div class="time-estimate">
+Time estimated: 2 h; taken XXX h; date started: 2020-03-07; date completed: 2020-MM-DD
+</div>
+
+===Progress===
+
+;Practise using GSEA
+: Notes ...
+
+;answer the following questions:   
+1) Explain the reasons for using each of the above parameters.  <br>
+2) What is the top gene set returned for the Mesenchymal sub type? What is the top gene set returned for the Immunoreactive subtype? For each of the genesets answer the below questions: <br> 
+i) What is its pvalue, ES, NES and FDR associated with it. <br>
+ii)How many genes in its leading edge? <br> 
+iii) What is the top gene associated with this geneset. <br>
+
+=== Conclusion and outlook===
+
+Describe ...
+
+{{Vspace}}
