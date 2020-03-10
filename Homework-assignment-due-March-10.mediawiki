@@ -13,9 +13,10 @@ __TOC__
 ;Objective
 Complete the homework assignment here : 
 https://github.com/bcb420-2020/Student_Wiki/wiki#Homework_assignment__Due_March_102020
+<br>
 
 <div class="time-estimate">
-Time estimated: 2 h; taken XXX h; date started: 2020-03-07; date completed: 2020-MM-DD
+Time estimated: 2 h; taken 3.5 h; date started: 2020-03-07; date completed: 2020-03-10
 </div>
 
 ===Progress===
