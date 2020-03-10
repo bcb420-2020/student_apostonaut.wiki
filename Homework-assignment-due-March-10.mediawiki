@@ -53,14 +53,15 @@ I used the following web page from the Bader lab as a reference for the above sc
 ;2) What is the top gene set returned for the Mesenchymal sub type? What is the top gene set returned for the Immunoreactive subtype? For each of the genesets answer the below questions: <br> 
 ;Mesenchymal sub type
 The top hit for the Mesenchymal sub type is "HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION%MSIGDB_C2%HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION" <br>
--pvalue=0.000, ES=0.86, NES=2.64 and FDR=0.000 (p-values only had 3 decimal places given)<br>
--'''How many genes in its leading edge?''' SIZE=193 <br>
+-'''pvalue'''=0.000, '''ES'''=0.86, '''NES'''=2.64 and '''FDR'''=0.000 (p-values only had 3 decimal places given)<br>
+-'''How many genes in its leading edge?''' SIZE=193 (Leading edge stats: tags=57%, list=7%, signal=60%) <br>
 -'''top gene''' FBN1<br>
 
 ;Immunoreactive subtype
 The top hit for the Immunoreactive subtype is "HALLMARK_INTERFERON_ALPHA_RESPONSE%MSIGDB_C2%HALLMARK_INTERFERON_ALPHA_RESPONSE"
--'''pvalue, ES, NES and FDR''' <br>
--'''How many genes in its leading edge?''' <br>
+-'''pvalue'''=0.000, '''ES'''=-0.86, '''NES'''=-3.02 and '''FDR'''=0.000 <br>
+
+-'''How many genes in its leading edge?''' SIZE=94 (Leading edge stats: tags=70%, list=7%, signal=75%)<br>
 -'''top gene ''' <br>
 
 === Conclusion and outlook===
