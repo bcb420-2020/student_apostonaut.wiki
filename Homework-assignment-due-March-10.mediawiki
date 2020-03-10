@@ -47,7 +47,7 @@ I used the following web page from the Bader lab as a reference for the above sc
 '''-collapse false''' : collapsing was done with "collapse_ExpressionMatrix.py" by bader lab <br>
 '''-set_max 200 -set_min 15 ''': looking at gene sets between 15-200 genes in size. This is because larger gene sets may have vague functions/categories which are less meaningful when trying to interpret top hits. <br>
 '''-scoring_scheme weighted ''': in GSEA paper they state "In the original implementation, the running-sum statistic used equal weights at every step, which yielded high scores for sets clustered near the middle of the ranked list. These sets do not represent biologically relevant correlation with the phenotype. We addressed this issue by weighting the steps according to each gene's correlation with a phenotype. " <br>
-'''-nperm 1000 '''<br>
+'''-nperm 1000 ''' : In the paper they state " We estimate the statistical significance (nominal P value) of the ES by using an empirical phenotype-based permutation test procedure that preserves the complex correlation structure of the gene expression data. Specifically, we permute the phenotype labels and recompute the ES of the gene set for the permuted data, which generates a null distribution for the ES. ". Allows for calculation of Enrichment Score <br>
 
 
 ;2) What is the top gene set returned for the Mesenchymal sub type? What is the top gene set returned for the Immunoreactive subtype? For each of the genesets answer the below questions: <br> 
@@ -62,10 +62,10 @@ The top hit for the Immunoreactive subtype is "HALLMARK_INTERFERON_ALPHA_RESPONS
 -'''pvalue'''=0.000, '''ES'''=-0.86, '''NES'''=-3.02 and '''FDR'''=0.000 <br>
 
 -'''How many genes in its leading edge?''' SIZE=94 (Leading edge stats: tags=70%, list=7%, signal=75%)<br>
--'''top gene ''' <br>
+-'''top gene ''' PROCR <br>
 
 === Conclusion and outlook===
 
-Describe ...
+This was a useful exercise to learn how to use GSEA. Overall it is a decent tool. Its documentation is lacking in some ways, and the results are not displayed ideally, and user interface not great (e.g. p-values only to 3 decimal places, GUI seemed to be broken). 
 
 {{Vspace}}
