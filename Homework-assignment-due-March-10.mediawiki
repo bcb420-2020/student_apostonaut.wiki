@@ -40,7 +40,32 @@ outdir=$topdir/outdir
 
 ;answer the following questions:   
 1) Explain the reasons for using each of the above parameters.  <br>
--collapse false <br>
+-collapse false : collapsing was done with "collapse_ExpressionMatrix.py" by bader lab <br>
+-set_max 200 -set_min 15 : looking at gene sets between 15-200 genes in size. This is because larger gene sets may have vague functions/categories which are less meaningful when trying to interpret top hits. <br>
+-scoring_scheme weighted : in GSEA paper, they mention <br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
 <br>
 <br>
 <br>
