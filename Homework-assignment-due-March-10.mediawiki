@@ -22,11 +22,11 @@ Time estimated: 2 h; taken 3.5 h; date started: 2020-03-07; date completed: 2020
 ===Progress===
 
 ;Practise using GSEA
-For some reason the GUI did not work for me. I was not able to use the box to select "ranked file". It simply glitched. I'm not sure whether I was using it incorrectly or there was simply a bug. For this reason, I elected to use the command line interface instead <br>
--encountered error "Chip parameter must be specified as you asked to analyze in the space of gene symbols. Chip is used to collapse probe ids into symbols." <br>
--SLC35E2 gene has 2 entries in the "MesenvsImmuno_RNASeq_ranks.rnk" file. Therefore, I removed the folllowing entry from the rnk file: <br>
-SLC35E2	0.642787466047504 <br>
--It seems this was not the reason I received an error. It was due to "-collapse no" needing to be changed to "-collapse false". It was interpreting -collapse as true, and requiring a chip parameter because of this <br>
+*For some reason the GUI did not work for me. I was not able to use the box to select "ranked file". It simply glitched. I'm not sure whether I was using it incorrectly or there was simply a bug. For this reason, I elected to use the command line interface instead <br>
+*encountered error "Chip parameter must be specified as you asked to analyze in the space of gene symbols. Chip is used to collapse probe ids into symbols." <br>
+*SLC35E2 gene has 2 entries in the "MesenvsImmuno_RNASeq_ranks.rnk" file. Therefore, I removed the folllowing entry from the rnk file: "SLC35E2	0.642787466047504" <br>
+
+*It seems this was not the reason I received an error. It was due to "-collapse no" needing to be changed to "-collapse false". It was interpreting -collapse as true, and requiring a chip parameter because of this <br>
 <br>
 The script I used is as follows
 ```
