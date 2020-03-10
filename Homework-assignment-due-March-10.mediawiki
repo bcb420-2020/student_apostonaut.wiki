@@ -45,25 +45,25 @@ I used the following web page from the Bader lab as a reference for the above sc
 
  
 ;1) Explain the reasons for using each of the above parameters. <br>
-'''-collapse false''' : collapsing was done with "collapse_ExpressionMatrix.py" by bader lab <br>
-'''-set_max 200 -set_min 15 ''': looking at gene sets between 15-200 genes in size. This is because larger gene sets may have vague functions/categories which are less meaningful when trying to interpret top hits. <br>
-'''-scoring_scheme weighted ''': in GSEA paper they state "In the original implementation, the running-sum statistic used equal weights at every step, which yielded high scores for sets clustered near the middle of the ranked list. These sets do not represent biologically relevant correlation with the phenotype. We addressed this issue by weighting the steps according to each gene's correlation with a phenotype. " <br>
-'''-nperm 1000 ''' : In the paper they state " We estimate the statistical significance (nominal P value) of the ES by using an empirical phenotype-based permutation test procedure that preserves the complex correlation structure of the gene expression data. Specifically, we permute the phenotype labels and recompute the ES of the gene set for the permuted data, which generates a null distribution for the ES. ". Allows for calculation of Enrichment Score <br>
+*'''-collapse false''' : collapsing was done with "collapse_ExpressionMatrix.py" by bader lab <br>
+*'''-set_max 200 -set_min 15 ''': looking at gene sets between 15-200 genes in size. This is because larger gene sets may have vague functions/categories which are less meaningful when trying to interpret top hits. <br>
+*'''-scoring_scheme weighted ''': in GSEA paper they state "In the original implementation, the running-sum statistic used equal weights at every step, which yielded high scores for sets clustered near the middle of the ranked list. These sets do not represent biologically relevant correlation with the phenotype. We addressed this issue by weighting the steps according to each gene's correlation with a phenotype. " <br>
+*'''-nperm 1000 ''' : In the paper they state " We estimate the statistical significance (nominal P value) of the ES by using an empirical phenotype-based permutation test procedure that preserves the complex correlation structure of the gene expression data. Specifically, we permute the phenotype labels and recompute the ES of the gene set for the permuted data, which generates a null distribution for the ES. ". Allows for calculation of Enrichment Score <br>
 
 
 ;2) What is the top gene set returned for the Mesenchymal sub type? What is the top gene set returned for the Immunoreactive subtype? For each of the genesets answer the below questions: <br> 
 ;Mesenchymal sub type
 The top hit for the Mesenchymal sub type is "HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION%MSIGDB_C2%HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION" <br>
--'''pvalue'''=0.000, '''ES'''=0.86, '''NES'''=2.64 and '''FDR'''=0.000 (p-values only had 3 decimal places given)<br>
--'''How many genes in its leading edge?''' SIZE=193 (Leading edge stats: tags=57%, list=7%, signal=60%) <br>
--'''top gene''' FBN1<br>
+*'''pvalue'''=0.000, '''ES'''=0.86, '''NES'''=2.64 and '''FDR'''=0.000 (p-values only had 3 decimal places given)<br>
+*'''How many genes in its leading edge?''' SIZE=193 (Leading edge stats: tags=57%, list=7%, signal=60%) <br>
+*'''top gene''' FBN1<br>
 
 ;Immunoreactive subtype
 The top hit for the Immunoreactive subtype is "HALLMARK_INTERFERON_ALPHA_RESPONSE%MSIGDB_C2%HALLMARK_INTERFERON_ALPHA_RESPONSE"
--'''pvalue'''=0.000, '''ES'''=-0.86, '''NES'''=-3.02 and '''FDR'''=0.000 <br>
+*'''pvalue'''=0.000, '''ES'''=-0.86, '''NES'''=-3.02 and '''FDR'''=0.000 <br>
 
--'''How many genes in its leading edge?''' SIZE=94 (Leading edge stats: tags=70%, list=7%, signal=75%)<br>
--'''top gene ''' PROCR <br>
+*'''How many genes in its leading edge?''' SIZE=94 (Leading edge stats: tags=70%, list=7%, signal=75%)<br>
+*'''top gene ''' PROCR <br>
 
 === Conclusion and outlook===
 
