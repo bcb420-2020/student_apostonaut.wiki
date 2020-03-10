@@ -25,17 +25,25 @@ Time estimated: 2 h; taken XXX h; date started: 2020-03-07; date completed: 2020
 -SLC35E2 gene has 2 entries in the "MesenvsImmuno_RNASeq_ranks.rnk" file. Therefore, I removed the folllowing entry from the rnk file: <br>
 SLC35E2	0.642787466047504 <br>
 -It seems this was not the reason I received an error. It was due to "-collapse no" needing to be changed to "-collapse false". It was interpreting -collapse as true, and requiring a chip parameter because of this <br>
-
+<br>
+The script I used is as follows
+```
 #!/bin/bash
 topdir=/Users/andreeduquette/BCB420/student_apostonaut/homework-March10-2020
 gmt=$topdir/Human_GOBP_AllPathways_no_GO_iea_February_01_2020_symbol.gmt
 #rnk=$topdir/MesenvsImmuno_RNASeq_ranks.rnk
 rnk=$topdir/MesenvsImmuno_RNASeq_ranks.SLC35E2_dup_removed.rnk
 outdir=$topdir/outdir
-/Users/andreeduquette/GSEA_4.0.3/gsea-cli.sh GSEAPreranked -gmx $gmt -nperm 1000 -set_max 200 -set_min 15 -rnk $rnk -collapse false -scoring_scheme weighted -rpt_label march10-homework -out $outdir
+/Users/andreeduquette/GSEA_4.0.3/gsea-cli.sh GSEAPreranked -gmx $gmt -nperm 1000 -set_max 200 \
+ -set_min 15 -rnk $rnk -collapse false -scoring_scheme weighted -rpt_label march10-homework -out $outdir
+```
 
 ;answer the following questions:   
 1) Explain the reasons for using each of the above parameters.  <br>
+-collapse false <br>
+<br>
+<br>
+<br>
 2) What is the top gene set returned for the Mesenchymal sub type? What is the top gene set returned for the Immunoreactive subtype? For each of the genesets answer the below questions: <br> 
 i) What is its pvalue, ES, NES and FDR associated with it. <br>
 ii)How many genes in its leading edge? <br> 
