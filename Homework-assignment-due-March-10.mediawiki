@@ -21,6 +21,7 @@ Time estimated: 2 h; taken XXX h; date started: 2020-03-07; date completed: 2020
 ===Progress===
 
 ;Practise using GSEA
+For some reason the GUI did not work for me. I was not able to use the box to select "ranked file". It simply glitched. I'm not sure whether I was using it incorrectly or there was simply a bug. For this reason, I elected to use the command line interface instead <br>
 -encountered error "Chip parameter must be specified as you asked to analyze in the space of gene symbols. Chip is used to collapse probe ids into symbols." <br>
 -SLC35E2 gene has 2 entries in the "MesenvsImmuno_RNASeq_ranks.rnk" file. Therefore, I removed the folllowing entry from the rnk file: <br>
 SLC35E2	0.642787466047504 <br>
@@ -41,15 +42,21 @@ outdir=$topdir/outdir
 I used the following web page from the Bader lab as a reference for the above script: http://download.baderlab.org/StemCellProject/geneExpression/GSEA_Settings.html <br>
 <br>
 
-;answer the following questions:   
-1) Explain the reasons for using each of the above parameters.  <br>
+ 
+;1) Explain the reasons for using each of the above parameters. <br>
 '''-collapse false''' : collapsing was done with "collapse_ExpressionMatrix.py" by bader lab <br>
 '''-set_max 200 -set_min 15 ''': looking at gene sets between 15-200 genes in size. This is because larger gene sets may have vague functions/categories which are less meaningful when trying to interpret top hits. <br>
 '''-scoring_scheme weighted ''': in GSEA paper they state "In the original implementation, the running-sum statistic used equal weights at every step, which yielded high scores for sets clustered near the middle of the ranked list. These sets do not represent biologically relevant correlation with the phenotype. We addressed this issue by weighting the steps according to each gene's correlation with a phenotype. " <br>
 '''-nperm 1000 '''<br>
 
 
-2) What is the top gene set returned for the Mesenchymal sub type? What is the top gene set returned for the Immunoreactive subtype? For each of the genesets answer the below questions: <br> 
+;2) What is the top gene set returned for the Mesenchymal sub type? What is the top gene set returned for the Immunoreactive subtype? For each of the genesets answer the below questions: <br> 
+;Mesenchymal sub type
+The top hit for the Mesenchymal sub type is "HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION%MSIGDB_C2%HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION"
+
+;Immunoreactive subtype
+The top hit for the Immunoreactive subtype is "HALLMARK_INTERFERON_ALPHA_RESPONSE%MSIGDB_C2%HALLMARK_INTERFERON_ALPHA_RESPONSE"
+
 i) What is its pvalue, ES, NES and FDR associated with it. <br>
 ii)How many genes in its leading edge? <br> 
 iii) What is the top gene associated with this geneset. <br>
