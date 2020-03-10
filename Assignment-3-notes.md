@@ -1,3 +1,3 @@
 A3 notes will be uploaded via git concurrent with A3 progress. The final formatting will take place at the end. Proof of ongoing engagement can be verified by the commit history here: [A3 notes](https://github.com/bcb420-2020/student_apostonaut/blob/master/assignment3/notes.txt)
 
-`$ docker run -v /Users/andreeduquette/BCB420/student_apostonaut/assignment1:/home/username -e USER=username -e PASSWORD=password -p 8787:8787 geometadb_edger_rnotebooks:latest`  
+`$ docker run -v /Users/andreeduquette/BCB420/student_apostonaut/assignment3:/home/username -e USER=username -e PASSWORD=password -p 8787:8787 geometadb_edger_rnotebooks_heatmap_gprofiler_kable:latest`  
