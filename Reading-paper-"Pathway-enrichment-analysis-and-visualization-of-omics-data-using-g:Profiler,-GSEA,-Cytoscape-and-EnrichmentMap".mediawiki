@@ -1,0 +1,24 @@
+
+
+== Reading paper ==
+
+;Objective
+Get a better understanding of the process of analysis and visualization of data for assignment 3
+
+<div class="time-estimate">
+Time estimated: 1 h; taken XXX h; date started: 2020-03-24; date completed: 2020-MM-DD
+</div>
+
+===Progress===
+
+;Activity 1
+: Notes ...
+
+;Activity 2
+: Notes ...
+
+=== Conclusion and outlook===
+
+Describe ...
+
+{{Vspace}}
