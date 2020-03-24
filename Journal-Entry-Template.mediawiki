@@ -18,8 +18,8 @@ Time estimated: XXX h; taken XXX h; date started: 2020-MM-DD; date completed: 20
 
 ===Progress===
 
-;Activity 1
-: Notes ...
+;Pathway diagrams
+* used GeneMANIA to look at the 
 
 ;Activity 2
 : Notes ...
