@@ -9,3 +9,7 @@ MARCH 24 2020 <br>
 
 * need to find a better way to view significant genes relating to Wnt pthway .
 * perhaps there is a way to look at only a subset of genes, i.e. maybe the "leading edge" of genes for the GO term?
+
+; GO term GO:0090090 leading edge
+* selected only those on leading edge of "negative regulation of canonical Wnt signaling pathway"
+![GO:0090090 leading edge](https://github.com/bcb420-2020/student_apostonaut/blob/master/assignment3/neg.regulation.wnt.signalling.leading.edge.GO:0090090.png)
