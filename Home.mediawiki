@@ -19,8 +19,4 @@ __TOC__
 * [[GSEA-and-MSigDB | https://github.com/bcb420-2020/student_apostonaut/wiki/GSEA-and-MSigDB]]
 * [[Assignment 1 notes | https://github.com/bcb420-2020/student_apostonaut/wiki/Assignment-1-notes]]
 * [[Assignment 2 notes | https://github.com/bcb420-2020/student_apostonaut/wiki/Assignment-2-notes]]
-
-
-
-== insights! ==
-* [[ insights! wiki page | https://github.com/bcb420-2020/student_apostonaut/wiki/insights!]]
+* [[Assignment 3 notes | https://github.com/bcb420-2020/student_apostonaut/wiki/Assignment-3-notes]]
