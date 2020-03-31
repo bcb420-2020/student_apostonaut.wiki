@@ -6,19 +6,15 @@
 Get a better understanding of the process of analysis and visualization of data for assignment 3
 
 <div class="time-estimate">
-Time estimated: 1 h; taken XXX h; date started: 2020-03-24; date completed: 2020-MM-DD
+Time estimated: 1 h; taken 2 h; date started: 2020-03-24; date completed: 2020-03-30
 </div>
 
-===Progress===
 
-;Activity 1
-: Notes ...
 
-;Activity 2
-: Notes ...
+This paper was helpful in understanding the steps and process overarching Assignment 3. There are many involved steps in assignment 3, and this paper served as a reference point for staying on track with the workflow
 
-=== Conclusion and outlook===
 
-Describe ...
+
+
 
 {{Vspace}}
