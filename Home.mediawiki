@@ -17,6 +17,8 @@ __TOC__
 * [[R basics journal entry (Ch 7 to 15) | https://github.com/bcb420-2020/student_apostonaut/wiki/R-basics-journal-entry-(Ch-7-to--15)]]
 * [[Bioinfo Basics (quiz preparation) | https://github.com/bcb420-2020/student_apostonaut/wiki/Bioinfo-Basics-(quiz-preparation)]]
 * [[GSEA-and-MSigDB | https://github.com/bcb420-2020/student_apostonaut/wiki/GSEA-and-MSigDB]]
+* [[GSEA Homework-Assignment---Due-February-25,-2020 | https://github.com/bcb420-2020/student_apostonaut/wiki/Homework-Assignment---Due-February-25,-2020 ]]
+
 * [[Assignment 1 notes | https://github.com/bcb420-2020/student_apostonaut/wiki/Assignment-1-notes]]
 * [[Assignment 2 notes | https://github.com/bcb420-2020/student_apostonaut/wiki/Assignment-2-notes]]
 * [[Assignment 3 notes | https://github.com/bcb420-2020/student_apostonaut/wiki/Assignment-3-notes]]
