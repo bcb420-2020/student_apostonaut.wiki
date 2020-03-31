@@ -15,7 +15,8 @@ __TOC__
 * [[R basics journal entry (Ch 7 to 15) | https://github.com/bcb420-2020/student_apostonaut/wiki/R-basics-journal-entry-(Ch-7-to--15)]]
 * [[Bioinfo Basics (quiz preparation) | https://github.com/bcb420-2020/student_apostonaut/wiki/Bioinfo-Basics-(quiz-preparation)]]
 * [[GSEA-and-MSigDB | https://github.com/bcb420-2020/student_apostonaut/wiki/GSEA-and-MSigDB]]
-* [[GSEA Homework-Assignment---Due-February-25,-2020 | https://github.com/bcb420-2020/student_apostonaut/wiki/Homework-Assignment---Due-February-25,-2020 ]]
+* [[g:profiler Homework-Assignment---Due-February-25,-2020 | https://github.com/bcb420-2020/student_apostonaut/wiki/Homework-Assignment---Due-February-25,-2020 ]]
+* [[ GSEA homework due Mar 10 | https://github.com/bcb420-2020/student_apostonaut/wiki/Homework-assignment-due-March-10 ]]
 * [[Reading paper "Pathway enrichment analysis and visualization of omics data using g:Profiler, GSEA, Cytoscape and EnrichmentMap" | https://github.com/bcb420-2020/student_apostonaut/wiki/Reading-paper-%22Pathway-enrichment-analysis-and-visualization-of-omics-data-using-g:Profiler,-GSEA,-Cytoscape-and-EnrichmentMap%22]]
 
 ==Assignment journals==
