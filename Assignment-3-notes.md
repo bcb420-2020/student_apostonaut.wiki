@@ -79,3 +79,26 @@ CELL CYCLE DNA REPLICATION%GOBP%GO:0044786<br>
  NUCLEAR DNA REPLICATION%GOBP%GO:0033260<br>
 
 -main themes: "E2F", "DNA replicatoin", "ATR signaling/replication stress", "cell cycle checkpoints"<br>
+
+Comparison with A2:<br>
+In assignment 2: <br>
+Upregulated: protein localization, lytic vacuole/lysosome, Axonogenesis, wnt signaling, (Ras) GTPase binding, and synapse-related terms.<br>
+Downregulated: DNA replication, cell cycle checkpoint, and chromosome segregation gene sets, retinoblastoma Gene in Cancer <br>
+
+HDAC expression:<br>
+"HDIs bind to the zinc-containing catalytic domain of the histone deacetylase (HDACs) and they repress the deacetylase enzymatic activity. " (https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6480157/)<br>
+-interestingly, expression of HDACs in SAHA-treated dHAECs is increased for the mostpart:<br>
+
+APRIL 2 2020<br>
+I have mostly completed all aspects of the assignment. I have elected not to automate cytoscape and GSEA, as cytoscape has not been working on my machine any longer, and I suspect that similar issues will arise when trying to automate in the R notebook, as it seems the application needs to be open on my machine in order to run it from R. <br>
+Additionally, I have only 4G of RAM on my computer, and running GSEA and Cytoscape is time-consuming. I simply don't have time to test this process to ensure that my notebook will compile.<br>
+The theme network that I have in my final report is not as good as I would like. Unfortunately I could not improve it further, since it seems that Cytoscape now requires more RAM than I have on my machine. It is possibly due to an update from Cytoscape, or installing apps within it. It is hard to say. <br>
+I have decided instead to go for a more detailed literature review of the topic of HDACs and SAHA, and focus more on the biology of the Wnt pathway instead of the automation.<br>
+
+For future reference, automation info for GSEA and Cytoscape is here (for when I get a better machine!):<br>
+
+Automate GSEA and Cytoscape: https://baderlab.github.io/Cytoscape_workflows/EnrichmentMapPipeline/Protocol2_createEM.html<br>
+
+The docker command I'm using to run my container is as follows:<br>
+
+`$ docker run -v /Users/andreeduquette/Sandbox/student_apostonaut:/home/username -e USER=username -e PASSWORD=password -p 8787:8787 geometadb_edger_rnotebooks_heatmap_gprofiler_kable:latest`<br>
